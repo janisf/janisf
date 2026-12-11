@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Janis 👋
 
-<!--
-**janisf/janisf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I connect AI and automation to businesses that run on WordPress.
 
-Here are some ideas to get you started:
+- 🧑🏻‍💻 Self-taught, coding the web since 2005: PHP, JavaScript, WordPress, Server Admin, Cybersec
+- 🏢 Founder of [Realode](https://realode.co): AI integration, automation, cybersecurity, custom solutions, maintenance & hosting
+- 🏅 Codeable Certified Expert · Automattic for Agencies member · ex-[XWP](https://xwp.co) (WordPress VIP) · ex-[Syde](https://syde.com)
+- 🌏 BA Asian Studies, University of Bonn · polyglot TCK · based in Bangkok
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Work With
+
+WordPress & WooCommerce · PHP · JavaScript / TypeScript · Next.js · Tailwind · n8n · LLM APIs · Docker · WordPress VIP & Pressable
+
+### Find Me
+
+[janfrei.com](https://janfrei.com) · [LinkedIn](https://www.linkedin.com/in/janisfreimann/) · [@janisfreimann](https://x.com/janisfreimann) · [Codeable](https://www.codeable.io/developers/janis-freimann-realode/)
